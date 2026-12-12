@@ -14,7 +14,8 @@ Twice.
 
 > Please don't worry about me: my soil cracked Tuesday, giving me a lovely clear view of you watering the plastic fern beside me, twice.
 
-The line is 134 characters against the 200-character cap. The cracked
+The line is 134 characters against the 200-character cap — the plant
+has had weeks to compose it, and it shows in what was left out. The cracked
 soil is the one concrete detail of plant life, dated like an entry in
 a ledger the owner never knew was being kept. The plastic fern does
 the cutting: the owner did not forget how to water, or even forget to
